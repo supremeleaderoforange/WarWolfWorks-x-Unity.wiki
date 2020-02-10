@@ -12,7 +12,7 @@ Currently, the WarWolfWorks library's key points are:
 
 ## Getting Started
 First, you need to clone the depository, copy the "Plugins" folder, and paste it inside your project's Assets folder; Once you have done that, Unity will start compiling for up to a minute.
-After Unity finishes compiling, you will a new menu bar at the top called WarWolfWorks; Click on the WarWolfWorks>Settings options.
+After Unity finishes compiling, you will see a new menu bar at the top called WarWolfWorks; Click on the WarWolfWorks>Settings options.
 
 ![](https://puu.sh/F8XcC.png)
 
