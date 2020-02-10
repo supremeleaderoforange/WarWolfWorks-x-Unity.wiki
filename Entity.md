@@ -66,6 +66,8 @@ namespace AwesomeJoJoGame.EntitiesSystem
 }
 ```
 
+When you put that script on a GameObject, you will see a "Entity Name" field; This acts like a tag to help you find one or more specific entities using `EntityManager.Find(Predicate<Entity>)` or `EntityManager.FindAll(Predicate<Entity>)`.
+
 ## More Examples
 Now of course, the player wouldn't be the only entity in the game, otherwise it would defeat the whole point of having an Entity system. So let's make an two enemies `Slime` and `Zombie` with the sub-type `Enemy`:
 
@@ -229,7 +231,23 @@ Removes the first EntityComponent of given generic T type.
 ### `bool RemoveEntityComponent(Type)`
 Removes the first EntityComponent of given type.
 
-## Public 
+## Public Properties/Fields
+### `event Action<Entity, CallType> OnCallEventTrigger`
+Invoked when `OnAwake()`, `OnStart()`, `OnEnabled()`, `OnDisabled()` and `OnDestroyed()` are called.
+### `Quaternion Rotation`
+Pointer to transform.rotation.
+### `Vector3 Position`
+Pointer to transform.position.
+### `Vector3 Euler`
+Pointer to transform.eulerAngles.
+### `Stats Stats (get-only)`
+Stats class of the current entity. (Initiated on Entity creation.)
+### `AnimationManager AnimationManager (get-only)`
+The Entity's AnimationManager. (Only usable if entity was created with it.
+
+## Public Virtual Properties
+### `string Name`
+Name of the entity.
 
 ## Protected Virtual Methods
 ### `void OnAwake()`
