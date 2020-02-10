@@ -186,3 +186,70 @@ namespace AwesomeJoJoGame.EntitiesSystem
     }
 }
 ```
+
+To verify if an Entity has a parent and use it, you can simply type:
+```cs
+if(entity is IEntityParentable)
+{
+   ((IEntityParentable)entity).Parent.Position = Vector3.zero;
+}
+```
+
+## Public Methods
+### `T AddEntityComponent<T>() where T : Component, IEntityComponent`
+Adds an entity component based on given generic type.
+### `IEntityComponent AddEntityComponent(Type)`
+Adds an entity component based on given type.
+### `void Destroy()`
+Destroys the entity. Note: Required to use, do not use MonoBehaviour's Destroy method as it will likely break.
+### `void DestroyUnofficially()`
+Destroys the entity without calling any Destroy method.
+### `T GetEntityComponent<T>()`
+Gets the entity component of specified generic T type.
+### `T GEC<T>()`
+Equivalent to GetEntityComponent<T>().
+### `bool TryGetEntityComponent<T>(out T)`
+A try-get version of GetEntityComponent<T>.
+### `bool TGEC<T>(out T)`
+Equivalent to TryGetEntityComponent<T>(out T).
+### `IEnumerable<T> GetEntityComponents<T>()`
+Returns all entity components which are of given generic T type.
+### `IEntityComponent[] GetAllEntityComponents()`
+Returns all entity components.
+### `bool IsEntity(Type)`
+Returns true if the entity is of given type.
+### `bool IsUnderlyingEntity(Type)`
+Returns true if the entity's underlying type is equal to the given type.
+### `bool RemoveComponent<T>()`
+Removes the first EntityComponent of the given generic T type, without destroying it (The script stays, however the Entity will no longer detect it). Note: This method still calls `EntityComponent.OnDestroyed()`.
+### `bool RemoveComponent(IEntityComponent)`
+Removes a specific EntityComponent; Similarly to `RemoveComponent<T>()`, it removes it without destroying it.
+### `bool RemoveEntityComponent<T>() where T : Component, IEntityComponent`
+Removes the first EntityComponent of given generic T type.
+### `bool RemoveEntityComponent(Type)`
+Removes the first EntityComponent of given type.
+
+## Public 
+
+## Protected Virtual Methods
+### `void OnAwake()`
+Equivalent to MonoBehaviour.Awake().
+### `void OnStart()`
+Equivalent to MonoBehaviour.Start().
+### `void OnEnabled()`
+Equivalent to MonoBehaviour.OnEnable().
+### `void OnDisabled()`
+Equivalent to MonoBehaviour.OnDisable().
+### `void OnFixed()`
+Equivalent to MonoBehaviour.FixedUpdate().
+### `void OnUpdate()`
+Equivalent to MonoBehaviour.Update().
+### `void OnDestroyed()`
+Equivalent to MonoBehaviour.OnDestroy().
+### `void OnBeforeDestroy()`
+Called right before OnDestroyed().
+
+## Protected Methods
+### `void CallComponentMethods(CallType)`
+Calls the execution method of all EntityComponents.
+ 
