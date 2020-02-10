@@ -10,25 +10,25 @@ using WarWolfWorks.EntitiesSystem;
 ```
 line at the top of your script to work with it.
 
-### Entity class
+## Entity class
 The core class of the ES is simply called `Entity`, which is an [abstract class](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/abstract) that removes most [Unity MonoBehaviour methods](https://docs.unity3d.com/Manual/ExecutionOrder.html) and replaces them with an [overridable class](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/override).
 It is important to note that using any normal Unity method that has an overridable alternative can cause serious errors and execution order problems, so avoid using those at all costs.
 
-### Entity Manager
+## Entity Manager
 Entities are managed by the `EntityManager` [static class](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/static-classes-and-static-class-members), this includes instantiation, destruction, handling, etc...
 After the first scene is loaded, an EntityManager Game Object will appear as a persistent object inside your scene, which handles the update and fixed update methods of all entities; Make sure this object is never destroyed.
 
-### Entity Components
+## Entity Components
 All entity components derive from the `EntityComponent` [abstract class](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/abstract); Similarly to the `Entity` class, the same [Unity MonoBehaviour methods](https://docs.unity3d.com/Manual/ExecutionOrder.html) are replaced with an overridable alternative.
 Entity Components can be drawn from an entity by using the `Entity.GetEntityComponent<T>` method, which is a more optimal version of Unity's `GetComponent<T>`.
 The EntityComponent class comes with Pointer values like EntityComponent.Position, as well as EntityComponent.EntityMain, which points to the parent `Entity` script that doesn't require any specific execution order to be used. (meaning it can be used even inside `EntityComponent.OnAwake()`).
 
-### Statistics System
+## Statistics System
 The ES implements an advanced stats system, which is used to add/remove stat-like numbers from your entity, which can range anywhere from movement speed and gravity to attack speed and damage (this can get very specific, imagination is the limit); Statistics are accessed inside the `Stats` class, created automatically inside an `Entity` as `Entity.Stats`.
 
 For more info, see the [Wiki page on statistics (WIP)](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/).
 
-### Instantiation
+## Instantiation
 To instantiate an entity, you can do it in two different ways:
 * Prefabbed
 * From Scratch
@@ -80,7 +80,7 @@ namespace AwesomeJoJoGame.EntitiesSystem
 }
 ```
 
-### Existing/Premade Entity Components
+## Existing/Premade Entity Components
 The ES also contains pre-existing EntityComponents to further cut your development time using the entity system; Currently, all available pre-made scripts are:
 * [EntityHealth](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/) [(sealed)](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/sealed)
 * [EntityAttack](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/) [(sealed)](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/sealed)
