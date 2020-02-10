@@ -11,7 +11,7 @@ using WarWolfWorks.EntitiesSystem;
 line at the top of your script to work with it.
 
 ## Entity class
-The core class of the ES is simply called `[Entity](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/Entity)`, which is an [abstract class](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/abstract) that removes most [Unity MonoBehaviour methods](https://docs.unity3d.com/Manual/ExecutionOrder.html) and replaces them with an [overridable class](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/override).
+The core class of the ES is simply called [`Entity`](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/Entity), which is an [abstract class](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/abstract) that removes most [Unity MonoBehaviour methods](https://docs.unity3d.com/Manual/ExecutionOrder.html) and replaces them with an [overridable class](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/override).
 It is important to note that using any normal Unity method that has an overridable alternative can cause serious errors and execution order problems, so avoid using those at all costs.
 
 ## Entity Manager
