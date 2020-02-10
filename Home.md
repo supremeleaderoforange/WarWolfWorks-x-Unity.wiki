@@ -2,7 +2,7 @@
 In here, we will cover all parts of the library with detailed explanations and examples. This project was made entirely by WhiteWarriorWolf, the owner of WarWolfWorks over the course of around 5 months.
 
 ## First things first, What is the WarWolfWorks library?
-The WarWolfWorks library is a Unity extension/plugin which is used to dramatically reduce the boilerplate usually met when creating a new project, as well as provide general utility to help you throughout your development cycle.
+The WarWolfWorks library is a Unity extension/plugin which is used to drastically reduce the boilerplate usually met when creating a new project, as well as provide general utility to help you throughout your development cycle.
 
 Currently, the WarWolfWorks library's key points are:
 * [Full-Fledged Entity system](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/Entity-System): An Entity system to [make your game's code as reusable and reliable as possible](https://en.wikipedia.org/wiki/Composition_over_inheritance), with pre-made systems like EntityMovement2D/3D, EntityAttack, EntityHealth, etc...
