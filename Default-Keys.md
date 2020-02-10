@@ -83,3 +83,40 @@ Returns true if an entry with the given name is pressed.
 
 ### `bool GetKey(bool, params string[])`
 Returns true if all keys given are pressed (if bool value passed was false) or if any given key is pressed (if bool value passed was true) 
+
+### `bool GetKeyUp(string)`
+Returns true if an entry with the given name is lifted.
+
+### `bool GetKeyUp(bool, params string[])`
+Returns true if all keys given are lifted (if bool value passed was false) or if any given key is lifted (if bool value passed was true) (Note: passing false requires all keys to be lifted in the same frame, making it almost impossible to make this method return true)
+
+### `bool GetKeyDown(string)`
+Returns true if an entry with the given name is first pressed.
+
+### `bool GetKeyDown(bool, params string[])
+Returns true if all keys given are first pressed (if bool value passed was false) or if any given key is first pressed (if bool value passed was true)
+
+### `List<WKey> GetAllKeys()`
+Returns all entries; WKey is a small struct which contains the value and the name.
+
+### `bool KeyExists(string)`
+Returns true if the passed key name exists in the database.
+
+### `void AddKey(WKey)`
+Adds a key to the database. (Does not work while Optimization is active)
+
+### `void AddKey(string, KeyCode)`
+Adds a key to the database. (Does not work while Optimization is active)
+
+### `void ForceAddKey(string, KeyCode)`
+Adds a key to the database. (Works while Optimization is active, it is less optimal however)
+
+### `bool ChangeKeyName(string, string)`
+Changes the name of an entry. (Does not work while Optimization is active)
+
+### `void RemoveKey(string)`
+Removes a key from the database.(Does not work while Optimization is active)
+
+### `void ForceRemoveKey(string)`
+Removes a key from the database.(Works while Optimization is active, it is less optimal however)
+
