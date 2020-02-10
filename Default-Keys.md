@@ -37,11 +37,12 @@ namespace AwesomeJoJoGame.SomeSubCategoryOfZaWorudo
 
         private void Update()
         {
+            Rigidbody.velocity = Vector2.zero;
             Vector2 toMove = Vector2.zero;
 
             if (DefaultKeys.GetKey("Up"))
                 toMove = new Vector2(toMove.x, toMove.y + Speed);
-            if(DefaultKeys.GetKey("Down"))
+            if (DefaultKeys.GetKey("Down"))
                 toMove = new Vector2(toMove.x, toMove.y - Speed);
             if (DefaultKeys.GetKey("Left"))
                 toMove = new Vector2(toMove.x - Speed, toMove.y);
