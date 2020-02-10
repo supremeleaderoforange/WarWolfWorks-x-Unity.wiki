@@ -120,3 +120,6 @@ Removes a key from the database.(Does not work while Optimization is active)
 ### `void ForceRemoveKey(string)`
 Removes a key from the database.(Works while Optimization is active, it is less optimal however)
 
+## Public Properties
+### `bool IsOptimized`
+Returns true if Optimization system is enabled.
