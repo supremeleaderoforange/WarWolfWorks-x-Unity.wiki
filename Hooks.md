@@ -23,7 +23,7 @@ At the top of your script.
 * [WWWMath](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/Hooks.WWWMath): Mathematics! Yay!
 
 ## Public Methods
-**_These do not include Extention methods_**
+**_These do not include Extention methods that point to nested class methods_**
 ### `void AddEventTriggerListener(EventTrigger, EventTriggerType, Action<BaseEventData>)`
 Adds a Unity event to an [`EventTrigger`](https://docs.unity3d.com/Manual/script-EventTrigger.html).
 ### `T[] ArrayMerger<T>(T[], T[])`
@@ -88,4 +88,57 @@ Returns true if the first type implements the second. (second type must be a gen
 Returns true if the [`IEnumerable`](https://docs.microsoft.com/en-us/dotnet/api/system.collections.ienumerable?view=netframework-4.8) or all of it's elements are null.
 ### `bool IsSubclassOf(Type, Type)`
 Returns true if the first type is of subtype given.
-###
+### `int LayerNameToIndex(string)`
+Converts given layermask name into it's layer.
+### `bool ListContainsType<T>(List<T>, Type)`
+Returns true if the given list contains a specified type.
+### `int MaskGetter(int[])`
+Returns the LayerMask int value of all layers.
+### `int MaskToLayer(int)`
+Converts given bitmask to it's layer number.
+### `GameObject ObjectParent(GameObject)`
+Returns the parent GameObject of a given child GameObject.
+### `T Parse<T>(string) where T : System.Enum`
+Parses a string value to an Enum value.
+### `T? ParseNullable<T>(string) where T : struct`
+Attempts to parse a string value into an Enum value; If unsuccessful, returns null.
+### `Type ParseType(string)`
+Tries to parse a type with System.Type.GetType(System.String); if it fails, it then tries to itterate through every Assembly inside [`System.AppDomain.CurrentDomain`](https://docs.microsoft.com/en-us/dotnet/api/system.appdomain.currentdomain?view=netframework-4.8) to parse the given typeName.
+### `List<Type> ParseTypes(IEnumerable<string>)`
+Itterates through each string and uses Hooks.ParseType(string).
+### `Result PushAnsiStringToClipboard(string)`
+Pushes an ANSII string to clipboard. (Ctrl+C basically)
+### `Result PushStringToClipboard(string)`
+Pushes a standard string to clipboard.
+### `Result PushUnicodeStringToClipboard(string)`
+Pushes a Unicode string to clipboard.
+### `string RemoveArrayFromString(string, IEnumerable<string>)`
+Removes all entries inside the given IEnumerable<string> from string.
+### `RemoveElement(ref List<int>, int)`
+Removes element at given index from a referenced list.
+### `List<T> RemoveNull<T>(this List<T>)`
+Returns a list with all null elements removed (if any).
+### `T ReturnFromEnumerable<T>(IEnumerable<T>, T)`
+Returns an item from the given collection.
+### `Quaternion RotateTo(Vector3, Vector3, bool)`
+Creates a rotation from original position to destination.
+### `Quaternion RotateToNormalized(Vector3, Vector3)`
+Equivalent to UnityEngine.Quaternion.LookRotation(Vector3) with both vectors being normalized before calculation.
+### `Quaternion RotateTowards2D(Vector2, Vector2, bool, float)`
+Creates a rotation from a center position to a destination using Atan2.
+### `ICollection<T> SetCollectionSizeIfNull<T>(ICollection<T>, int)`
+Returns a new System.Collections.Generic.ICollection`1 of given size if collection passed was null.
+### `void StartCoroutine(MonoBehaviour, IEnumerator, ref bool)`
+Starts a singleton pattern coroutine.
+### `void StopCoroutine(MonoBehaviour, IEnumerator, ref bool)`
+Stops a singleton pattern coroutine.
+### `byte[] ToByteArray(string)`
+Equivalent to ASCII System.Text.Encoding.GetBytes(System.Char[]).
+### `Queue<T> ToQueueSized<T>(IEnumerable<T>, int, bool)`
+Takes a specified amount of elements of the given collection and puts them as a generic Queue.
+### `Stack<T> ToStackSized<T>(IEnumerable<T>, int, bool)`
+Takes a specified amount of elements of the given collection and puts them as a generic Stack.
+### `string ToStringFromBytes(this byte[])`
+Equivalent to ASCII System.Text.Encoding.GetString(System.Byte[]).
+### `GameObject TrueParent(GameObject)`
+Returns the oldest parent in the hierarchy of the given child object.
