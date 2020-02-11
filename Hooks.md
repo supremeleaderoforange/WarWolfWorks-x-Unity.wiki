@@ -43,10 +43,34 @@ Extern method pointer to [kernel32.dll's CopyMemory function](https://docs.micro
 ### `void DestroyObject<T>(T) where T : UnityEngine.Object`
 Destroys a [UnityObject](https://docs.unity3d.com/ScriptReference/Object.html).
 ### `bool EnumerableContains<T>(IEnumerable<T>, IEnumerable<T>)`
-Returns true if the second enumerable contains any element of the first.
+Returns true if the second [`IEnumerable`](https://docs.microsoft.com/en-us/dotnet/api/system.collections.ienumerable?view=netframework-4.8) contains any element of the first.
 ### `bool EnumerableContains<T>(IEnumerable<T>, T)`
-Returns true if the enumerable given contains object T.
+Returns true if the [`IEnumerable`](https://docs.microsoft.com/en-us/dotnet/api/system.collections.ienumerable?view=netframework-4.8) given contains object T.
 ### `string[] EnumerableToString<T>(IEnumerable<T>)`
 Calls [`ToString()`](https://docs.microsoft.com/en-us/dotnet/api/system.object.tostring?view=netframework-4.8) method of all items and returns them as an array.
 ### `float[] Get2DRotationsAroundPoint(float, int,`[`[float = 360]`](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/named-and-optional-arguments#optional-arguments)`)`
 Returns a list of rotations based around the amount given; amount 2 would return 0 and 180, 3 would return 0, 120 and 240, 4 would return 0, 80, 160 and 240, etc...
+### `TValue GetAttributeValue<TAttribute, TValue>(Type, Func<TAttribute, TValue>) where TAttribute :`[`Attribute`](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/attributes/)
+Returns an attribute value based on type and func given.
+### `KeyCode GetKeyStroke(int)`
+Returns the first key pressed in the same frame as this method is called; int determines the type of press:
+
+0: Held
+
+1: Pressed
+
+2: Released
+### `Transform GetOldestParent(Transform)`
+Returns the oldest parent of a child transform.
+### `Transform GetParent(Transform)`
+Returns the parent of a transform. (If null, returns the transform itself)
+### `Sprite GetSpriteFromSpriteSheet(string, string)`
+Gets the sprite of a multi-sprite spritesheet. (Spritesheet must be inside a resources folder)
+### `bool HasMethod(object, string)`
+Returns true if through reflection a method under given name was found inside the given object.
+### `bool Implements(Type, Type)`
+Returns true if the first type implements the second.
+### `bool ImplementsGeneric(Type, Type)`
+Returns true if the first type implements the second. (second type must be a generic type)
+### `bool IsEmpty<T>(IEnumerable<T>)`
+Returns true if the [`IEnumerable`](https://docs.microsoft.com/en-us/dotnet/api/system.collections.ienumerable?view=netframework-4.8) or all of it's elements are null.
