@@ -42,6 +42,18 @@ Converts an int value into the given generic T type of enum.
 Extern method pointer to [kernel32.dll's CopyMemory function](https://docs.microsoft.com/en-us/previous-versions/windows/desktop/legacy/aa366535(v=vs.85)).
 ### `void DestroyObject<T>(T) where T : UnityEngine.Object`
 Destroys a [UnityObject](https://docs.unity3d.com/ScriptReference/Object.html).
+### `float EnumerableConcat(IEnumerable<float>)`
+Merges all float values into one.
+### `float  EnumerableConcat(float, IEnumerable<float>)`
+Merges all float values into one with an origin point.
+### `int EnumerableConcat(IEnumerable<int>)`
+Merges all int values into one.
+### `int EnumerableConcat(int, IEnumerable<int>)`
+Merges all int values into one with an origin point.
+### `string EnumerableConcat(IEnumerable<string>)`
+Merges all string values into one.
+### `string EnumerableConcat(string, IEnumerable<string>)`
+Merges all string values into one with an origin point.
 ### `bool EnumerableContains<T>(IEnumerable<T>, IEnumerable<T>)`
 Returns true if the second [`IEnumerable`](https://docs.microsoft.com/en-us/dotnet/api/system.collections.ienumerable?view=netframework-4.8) contains any element of the first.
 ### `bool EnumerableContains<T>(IEnumerable<T>, T)`
@@ -74,3 +86,6 @@ Returns true if the first type implements the second.
 Returns true if the first type implements the second. (second type must be a generic type)
 ### `bool IsEmpty<T>(IEnumerable<T>)`
 Returns true if the [`IEnumerable`](https://docs.microsoft.com/en-us/dotnet/api/system.collections.ienumerable?view=netframework-4.8) or all of it's elements are null.
+### `bool IsSubclassOf(Type, Type)`
+Returns true if the first type is of subtype given.
+###
