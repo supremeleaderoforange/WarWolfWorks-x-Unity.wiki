@@ -142,3 +142,13 @@ Takes a specified amount of elements of the given collection and puts them as a 
 Equivalent to ASCII System.Text.Encoding.GetString(System.Byte[]).
 ### `GameObject TrueParent(GameObject)`
 Returns the oldest parent in the hierarchy of the given child object.
+
+## Public Properties/Fields
+### `const string TAG_PLAYER`
+Returns the Player default tag.
+### `float FixedFullSecond (get-only)`
+Returns Time.fixedDeltaTime * 60.
+### `IEnumerable<MethodInfo> HooksMethods`
+[MethodInfo](https://docs.microsoft.com/en-us/dotnet/api/system.reflection.methodinfo?view=netframework-4.8) of all methods inside Hooks (excluding nested classes).
+### `IEnumerable<MethodInfo> FullMethods (get-only)`
+[MethodInfo](https://docs.microsoft.com/en-us/dotnet/api/system.reflection.methodinfo?view=netframework-4.8) of all methods inside Hooks (including nested classes).
