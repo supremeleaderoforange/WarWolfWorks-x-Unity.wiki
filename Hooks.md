@@ -1,0 +1,52 @@
+`Hooks`, also known as Utilities, also known as what we need but do not deserve, is a class with hundreds of utility methods ranging from rendering, to raycasting, enumeration, physics, streaming, encrypting, mathematics, etc... With all methods being separated into nested classes for readability.
+
+To use `Hooks`, make sure to include
+```cs
+using WarWolfWorks.Utility;
+```
+At the top of your script.
+
+## Nested Classes
+* [Ciphers](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/Hooks.Ciphers): Contains methods to help you with string encryption by cyphers.
+* [Colors](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/Hooks.Colors): Contains utility methods for colors.
+* [Cursor](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/Hooks.Cursor): Contains utility methods for the cursor/pointer.
+* [Disappointment](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/Disappointment): Contains...I don't think you can call them "Utility" methods, can you?
+* [Enumeration](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/Hooks.Enumeration): Utility class based around lists, arrays, IEnumerators and other collections.
+* [LocalEncryption](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/Hooks.LocalEncryption): Encrypts string based on local machine encryption.
+* [Random](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/Hooks.Random): Randomness personified!
+* [Rendering](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/Hooks.Rendering): Utility based around rendering and cameras.
+* [RijndaelEcryption](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/Hooks.RijndaelEncryption): Encrypts a string based on the Rijndael algorithm. (Used primarily for obfuscation)
+* [RPhysics](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/Hooks.RPhysics): Utility class based around raycasting and physics.
+* [Streaming](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/Hooks.Streaming): Utility class which contains various utilities for Streaming, as well as a full-fledged Save system.
+* [Text](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/Hooks.Text): Utility class for string manipulation.
+* [Vectors](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/Hooks.Vectors): Utility class for positions and [Unity Vectors](https://docs.unity3d.com/Manual/UnderstandingVectorArithmetic.html).
+* [WWWMath](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/Hooks.WWWMath): Mathematics! Yay!
+
+## Public Methods
+**_These do not include Extention methods_**
+### `void AddEventTriggerListener(EventTrigger, EventTriggerType, Action<BaseEventData>)`
+Adds a Unity event to an [`EventTrigger`](https://docs.unity3d.com/Manual/script-EventTrigger.html).
+### `T[] ArrayMerger<T>(T[], T[])`
+Merges two arrays into one.
+### `void CallMethod(object, string, object[])`
+Attempts to call the method of a given object through reflection.
+### `void CallMethod(object, string, object[], BindingFlags)`
+Attempts to call the method of a given object through reflection with custom flags.
+### `void CallStaticMethod(Type, string, object[], BindingFlags)`
+Attempts to call a static method through reflection.
+### `void CheckForMainThread()`
+Looks of the current thread is the main thread; If not, it will throw a [WWWException](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/WWWException).
+### `T ConvertEnum<T>(int) where T : struct,`[`IConvertible`](https://docs.microsoft.com/en-us/dotnet/api/system.iconvertible?view=netframework-4.8)
+Converts an int value into the given generic T type of enum.
+### `void CopyMemory(IntPtr, IntPtr, uint)`
+Extern method pointer to [kernel32.dll's CopyMemory function](https://docs.microsoft.com/en-us/previous-versions/windows/desktop/legacy/aa366535(v=vs.85)).
+### `void DestroyObject<T>(T) where T : UnityEngine.Object`
+Destroys a [UnityObject](https://docs.unity3d.com/ScriptReference/Object.html).
+### `bool EnumerableContains<T>(IEnumerable<T>, IEnumerable<T>)`
+Returns true if the second enumerable contains any element of the first.
+### `bool EnumerableContains<T>(IEnumerable<T>, T)`
+Returns true if the enumerable given contains object T.
+### `string[] EnumerableToString<T>(IEnumerable<T>)`
+Calls [`ToString()`](https://docs.microsoft.com/en-us/dotnet/api/system.object.tostring?view=netframework-4.8) method of all items and returns them as an array.
+### `float[] Get2DRotationsAroundPoint(float, int,`[`[float = 360]`](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/named-and-optional-arguments#optional-arguments)`)`
+Returns a list of rotations based around the amount given; amount 2 would return 0 and 180, 3 would return 0, 120 and 240, 4 would return 0, 80, 160 and 240, etc...
