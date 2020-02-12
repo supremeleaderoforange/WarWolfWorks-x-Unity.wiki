@@ -1,4 +1,4 @@
-Hooks' `Cursor` [nested class](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/nested-types) contains all utility methods based around the mouse/pointer/cursor.
+[Hooks](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/Hooks)' `Cursor` [nested class](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/nested-types) contains all utility methods based around the mouse/pointer/cursor.
 
 ## Public Methods
 ### `Vector2 GetMouseUIPosition(Camera, bool)`
