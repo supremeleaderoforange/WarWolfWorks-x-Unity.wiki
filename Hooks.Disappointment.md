@@ -6,7 +6,7 @@ Causes a [stack overflow exception](https://docs.microsoft.com/en-us/dotnet/api/
 ### `void Freeze()`
 Freezes your game permanently.
 ### `Type GetRandomComponent()`
-Returns a random UnityEngine component type.
+Returns a random [`UnityEngine.Component`](https://docs.unity3d.com/ScriptReference/Component.html) type.
 ### `float MeterToBaldEaglePerObeseChild(float)`
 Calculates a metric value into bald eagles per obese child.
 ### `void UnityGameStressTest(float, Monobehaviour)`
