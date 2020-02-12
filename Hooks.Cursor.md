@@ -1,1 +1,1 @@
-WIP
+Hooks' Cursor [nested class](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/nested-types) contains all utility methods based around the mouse/pointer/cursor.
