@@ -1,3 +1,5 @@
+Hooks' Colors nested class contains all utility methods based on color.
+
 ## Public Methods
 ### `string ColorToHex(Color)`
 Returns the [Hexcode](https://en.wikipedia.org/wiki/Web_colors#HTML_color_names) of a color. (Pointer to [`UnityEngine.ColorUtility.ToHTMLStringRGB(Color)`](https://docs.unity3d.com/ScriptReference/ColorUtility.ToHtmlStringRGB.html))
