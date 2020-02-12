@@ -1,4 +1,4 @@
-Hooks' Colors nested class contains all utility methods based on color.
+Hooks' Colors [nested class](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/nested-types) contains all utility methods based on color.
 
 ## Public Methods
 ### `string ColorToHex(Color)`
