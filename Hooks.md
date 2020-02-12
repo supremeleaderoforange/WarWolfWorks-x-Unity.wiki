@@ -26,8 +26,6 @@ At the top of your script.
 **_These do not include Extention methods that point to nested class methods_**
 ### `void AddEventTriggerListener(EventTrigger, EventTriggerType, Action<BaseEventData>)`
 Adds a Unity event to an [`EventTrigger`](https://docs.unity3d.com/Manual/script-EventTrigger.html).
-### `T[] ArrayMerger<T>(T[], T[])`
-Merges two arrays into one.
 ### `void CallMethod(object, string, object[])`
 Attempts to call the method of a given object through reflection.
 ### `void CallMethod(object, string, object[], BindingFlags)`
@@ -54,10 +52,6 @@ Merges all int values into one with an origin point.
 Merges all string values into one.
 ### `string EnumerableConcat(string, IEnumerable<string>)`
 Merges all string values into one with an origin point.
-### `bool EnumerableContains<T>(IEnumerable<T>, IEnumerable<T>)`
-Returns true if the second [`IEnumerable`](https://docs.microsoft.com/en-us/dotnet/api/system.collections.ienumerable?view=netframework-4.8) contains any element of the first.
-### `bool EnumerableContains<T>(IEnumerable<T>, T)`
-Returns true if the [`IEnumerable`](https://docs.microsoft.com/en-us/dotnet/api/system.collections.ienumerable?view=netframework-4.8) given contains object T.
 ### `string[] EnumerableToString<T>(IEnumerable<T>)`
 Calls [`ToString()`](https://docs.microsoft.com/en-us/dotnet/api/system.object.tostring?view=netframework-4.8) method of all items and returns them as an array.
 ### `float[] Get2DRotationsAroundPoint(float, int,`[`[float = 360]`](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/named-and-optional-arguments#optional-arguments)`)`
@@ -84,18 +78,12 @@ Returns true if through reflection a method under given name was found inside th
 Returns true if the first type implements the second.
 ### `bool ImplementsGeneric(Type, Type)`
 Returns true if the first type implements the second. (second type must be a generic type)
-### `bool IsEmpty<T>(IEnumerable<T>)`
-Returns true if the [`IEnumerable`](https://docs.microsoft.com/en-us/dotnet/api/system.collections.ienumerable?view=netframework-4.8) or all of it's elements are null.
 ### `bool IsSubclassOf(Type, Type)`
 Returns true if the first type is of subtype given.
 ### `int LayerNameToIndex(string)`
 Converts given layermask name into it's layer.
 ### `bool ListContainsType<T>(List<T>, Type)`
 Returns true if the given list contains a specified type.
-### `int MaskGetter(int[])`
-Returns the LayerMask int value of all layers.
-### `int MaskToLayer(int)`
-Converts given bitmask to it's layer number.
 ### `GameObject ObjectParent(GameObject)`
 Returns the parent GameObject of a given child GameObject.
 ### `T Parse<T>(string) where T : System.Enum`
