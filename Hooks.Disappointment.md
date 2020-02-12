@@ -1,4 +1,4 @@
-The `Hooks.Disappointment` nested class contains methods to either troll your dear team members, or to mess around with Unity. Doesn't contain any useful methods.
+The [Hooks](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/Hooks).Disappointment nested class contains methods to either troll your dear team members, or to mess around with Unity. Doesn't contain any useful methods.
 
 ## Public Methods
 ### `bool CauseStackOverflow(bool)`
