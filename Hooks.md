@@ -10,7 +10,7 @@ At the top of your script.
 * [Ciphers](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/Hooks.Ciphers): Contains methods to help you with string encryption by cyphers.
 * [Colors](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/Hooks.Colors): Contains utility methods for colors.
 * [Cursor](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/Hooks.Cursor): Contains utility methods for the cursor/pointer.
-* [Disappointment](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/Disappointment): Contains...I don't think you can call them "Utility" methods, can you?
+* [Disappointment](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/Hooks.Disappointment): Contains...I don't think you can call them "Utility" methods, can you?
 * [Enumeration](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/Hooks.Enumeration): Utility class based around lists, arrays, IEnumerators and other collections.
 * [LocalEncryption](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/Hooks.LocalEncryption): Encrypts string based on local machine encryption.
 * [Random](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/Hooks.Random): Randomness personified!
