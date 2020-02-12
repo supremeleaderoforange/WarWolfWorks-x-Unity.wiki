@@ -104,7 +104,7 @@ Pushes a Unicode string to clipboard.
 Removes all entries inside the given IEnumerable<string> from string.
 ### `RemoveElement(ref List<int>, int)`
 Removes element at given index from a referenced list.
-### `List<T> RemoveNull<T>(this List<T>)`
+### `IEnumerable<T> RemoveNull<T>(this IEnumerable<T>)`
 Returns a list with all null elements removed (if any).
 ### `T ReturnFromEnumerable<T>(IEnumerable<T>, T)`
 Returns an item from the given collection.
