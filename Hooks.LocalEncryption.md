@@ -1,5 +1,7 @@
 [Hooks](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/Hooks)' `LocalEncryption` [nested class](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/nested-types) is used to encrypt/decrypt a string value with local machine encryption. See [`ProtectedData`](https://docs.microsoft.com/en-us/dotnet/api/system.security.cryptography.protecteddata?view=netframework-4.8) for more info.
 
+The important note is that this should ONLY be used on the same machine, it is also highly discouraged to use it for anything other than obfuscation.
+
 The salt used is:
 ```cs
 private static readonly byte[] Salt = new byte[]
