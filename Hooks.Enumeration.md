@@ -13,3 +13,15 @@ Simplified version of [Array.FindIndex](https://docs.microsoft.com/en-us/dotnet/
 Itterates through each element in an array and performs an action on it.
 ### `IEnumerable<T> InstantiateList<T>(IEnumerable<T>) where T : UnityEngine.Object`
 Returns a list of object that were passed through UnityObject.Instantiate.
+### `bool IsEmpty<T>(IEnumerable<T>)`
+Returns true if all elements are null or if the IEnumerable itself is null.
+### `bool ListContainsType<T>(List<T>, Type)`
+Returns true if the list contains a type. (Useful to see if a list of base classes contains an inherited class)
+### `void RemoveDefault<T>(IEnumerable<T>)`
+Removes all default elements inside a collection.
+### `void RemoveNull<T>(IEnumerable<T>)`
+Removes all null elements inside a collection.
+### `IEnumerable<T> ToGeneric<T>(IEnumerable)`
+Converts an [`IEnumerable`](https://docs.microsoft.com/en-us/dotnet/api/system.collections.ienumerable?view=netframework-4.8) into a generic [`IEnumerable<T>`](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.ienumerable-1?view=netframework-4.8).
+### `List<T> ToGenericList<T>(IList, bool)`
+Converts a generic [IList](https://docs.microsoft.com/en-us/dotnet/api/system.collections.ilist?view=netframework-4.8) into a [List<T>](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=netframework-4.8).
