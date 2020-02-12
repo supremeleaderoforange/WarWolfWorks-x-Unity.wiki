@@ -1,1 +1,2 @@
-WIP
+## Public Methods
+### `string ColorToHex(Color)`
