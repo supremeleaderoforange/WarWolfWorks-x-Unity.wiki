@@ -10,4 +10,4 @@ Returns a random UnityEngine component type.
 ### `float MeterToBaldEaglePerObeseChild(float)`
 Calculates a metric value into bald eagles per obese child.
 ### `void UnityGameStressTest(float, Monobehaviour)`
-Overloads the first active unity scene with random objects, changes the position of original ones, deletes their components or them, and causes a stack overflow per object in scene when float given is above 50.
+Overloads the first active unity scene with random objects, changes the position of original ones, deletes their components or them, and causes a [stack overflow exception](https://docs.microsoft.com/en-us/dotnet/api/system.stackoverflowexception?view=netframework-4.8) per object in scene when float given is above 50.
