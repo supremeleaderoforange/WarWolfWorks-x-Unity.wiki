@@ -1,4 +1,4 @@
-`Hooks`, also known as Utilities, also known as what we need but do not deserve, is a class with hundreds of utility methods ranging from rendering, to raycasting, enumeration, physics, streaming, encrypting, mathematics, etc... With all methods being separated into nested classes for readability.
+`Hooks`, also known as Utilities, also known as what we need but do not deserve, is a [static class](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/static-classes-and-static-class-members) with hundreds of utility methods ranging from rendering, to raycasting, enumeration, physics, streaming, encrypting, mathematics, etc... With all methods being separated into nested classes for readability.
 
 To use `Hooks`, make sure to include
 ```cs
