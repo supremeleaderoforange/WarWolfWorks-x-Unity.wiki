@@ -9,5 +9,5 @@ Gets the world position of the mouse.
 Returns a rotation from position based on the camera, which would rotate towards the mouse.
 
 ## Public Fields/Properties/Constants
-### `Vector2 MousePosInPercent`
+### `Vector2 MousePosInPercent (get-only)`
 Returns the anchored position of the mouse in Vector2.
