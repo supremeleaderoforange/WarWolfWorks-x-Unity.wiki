@@ -31,6 +31,10 @@ While they are similar, they do have distinct differences:
 All Catalog Save functionality is located under [`Hooks.Streaming`](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/Hooks.Streaming).
 
 ## Catalogs
-As it's name suggests, you save a value using catalogs, which is a class called [`Catalog`](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/Catalog-(Catalog-Saving)) located under [`Hooks.Streaming`](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/Hooks.Streaming).
+As it's name suggests, you save a value using catalogs, which is a class called `Catalog` located under [`Hooks.Streaming`](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/Hooks.Streaming).
 There are two types of catalogs: A save catalog used to save data, and a load catalog, which is used to load data.
 Using a save catalog to load data or a load catalog to save data will result in a [StreamingException](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/Streaming-Exception).
+
+For more info on Catalogs, See the [Catalog page](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/Catalog-(Catalog-Saving)).
+
+## How It Works
