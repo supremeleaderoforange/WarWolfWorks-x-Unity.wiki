@@ -13,5 +13,28 @@ It will automatically convert into:
 ```
 C:\Program Files (x86)\My Awesome Folder
 ```
+### `void EncryptFile(string, string)`
+Encrypts the contents of a given file using the rijndael encryption algorithm.
+### `void DecryptFile(string, string)`
+Decrypts the contents of a given file that was previously saved using EncryptFile.
+### `string[] GetAllFilesInFolder(string, string, bool)`
+Returns all files inside a given folder path. If bool value is true, it will include the path, not only the name of the file.
+Note: To use the file extension argument, you need to include a '*.' before the extension to indicate a regular expression, so instead of doing:
+```
+string[] files = GetAllFilesInFolder("C:\Program Files (x86)\My Awesome Folder", "ini", false);
+```
+You would do:
+```
+string[] files = GetAllFilesInFolder("C:\Program Files (x86)\My Awesome Folder", "*.ini", false);
+```
+### `string GetAssetsFilePath(string)`
+Returns a merged path between WarWolfWorks.Utility.Hooks.Streaming.AssetsPath and the file name given.
+### `string GetStreamingAssetsFilePath(string)`
+Returns a merged path between WarWolfWorks.Utility.Hooks.Streaming.StreamingAssetsPath and the file name given.
 ### `void LineChanger(string, int, string)`
 Changes the line of a file at the specified index to a new text.
+## Public Fields/Properties/Constants
+### `string StreamingAssetsPath (get-only)`
+Returns the full path towards a project's StreamingAssets folder.
+### `string AssetsPath (get-only)`
+Returns the full path towards a project's Assets folder.
