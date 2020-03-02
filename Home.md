@@ -1,5 +1,5 @@
 # Welcome to the WarWolfWorks-x-Unity wiki! 
-In here, we will cover all parts of the library with detailed explanations and examples. This project was made entirely by WhiteWarriorWolf, the owner of WarWolfWorks over the course of around 5 months.
+In here, we will cover all parts of the library with detailed explanations and examples. This project was made entirely by WhiteWarriorWolf, the owner of WarWolfWorks over the course of around 7 months.
 
 ## First things first, What is the WarWolfWorks library?
 The WarWolfWorks library is a Unity extension/plugin which is used to drastically reduce the boilerplate usually met when creating a new project, as well as provide general utility to help you throughout your development cycle.
