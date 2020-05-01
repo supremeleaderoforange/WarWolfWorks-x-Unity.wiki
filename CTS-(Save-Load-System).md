@@ -23,9 +23,9 @@ SomeOtherVariable IS 34
 ```
 
 While they are similar, they do have distinct differences:
-* to distinguish variable groups, INI uses a header while Catalog Save uses a wrapper.
-* Variable groups are called Sections in INI, while in Catalog Save they are called Categories.
-* Name to value pointer is '=' in INI while being ' IS ' in Catalog Save.
+* to distinguish variable groups, INI uses a header while CTS uses a wrapper.
+* Variable groups are called Sections in INI, while in CTS they are called Categories.
+* Name to value pointer is '=' in INI while being ' IS ' in CTS.
 
 All Catalog Save functionality is located under [`WarWolfWorks.IO.CTS`](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/Hooks.Streaming) under a **separate .dll file**.
 
