@@ -30,7 +30,7 @@ While they are similar, they do have distinct differences:
 All CTS functionality is located under `WarWolfWorks.IO.CTS` in a **separate .dll file**.
 
 ## Getting Started
-The core class to use is `Catalog`, which is assigned to a single wrapper in a file (covered at the beginning of this page); You initiate it by simply doing the following:
+The core class to use is [`Catalog`](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/Catalog-(CTS)), which is assigned to a single wrapper in a file (covered at the beginning of this page); You initiate it by simply doing the following:
 ```cs
 public static readonly Catalog CTS_MyCatalog = new Catalog("C:\Program Files (x86)\MyFolder\MyCTSFile.cts", "MyCategoryName");
 ```
