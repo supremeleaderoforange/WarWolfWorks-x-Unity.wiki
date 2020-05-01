@@ -39,3 +39,19 @@ Removes all variables that match the given condition.
 Renames an existing variable to another name.
 ### `void Reset()`
 Reverts ALL changes that were made to the given catalog.
+
+## Public Fields/Properties/Constants
+### `const string SV_VARIABLE_POINTER = " IS "`
+The string value used to separate the name of a variable from it's value.
+### `const char SV_CATEGORY_WRAP_BEGIN = '['`
+Indicates the start of a category line.
+### `const char SV_CATEGORY_WRAP_END = ']'`
+Indicates the end of a category line.
+### `const char SVARV_CATEGORY_END = '/'`
+Indicates a wrapper-closing category line.
+### `static readonly Regex Expression_Category_Start`
+A regular expression to match a Category Start line.
+### `static readonly Regex Expression_Category_End`
+A regular expression to match a Category End line.
+### `static readonly Regex Expression_Variable`
+A regular expression to match a variable line.
