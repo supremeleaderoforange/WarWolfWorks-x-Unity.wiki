@@ -1,5 +1,5 @@
 (The following content has been removed and is no longer available in the WarWolfWorks library)
-
+***
 An Entity System is used for most video games, however it takes a lot of boilerplate and effort in general to set one up.
 
 In this page, we will cover how WarWolfWorks' Entity System works, as well as how to use it as optimally as possible.
