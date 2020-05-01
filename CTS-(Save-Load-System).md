@@ -27,7 +27,7 @@ While they are similar, they do have distinct differences:
 * Variable groups are called Sections in INI, while in CTS they are called Categories.
 * Name to value pointer is '=' in INI while being ' IS ' in CTS.
 
-All Catalog Save functionality is located under [`WarWolfWorks.IO.CTS`](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/Hooks.Streaming) under a **separate .dll file**.
+All CTS functionality is located under [`WarWolfWorks.IO.CTS`](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/Hooks.Streaming) under a **separate .dll file**.
 
 ## Getting Started
 The core class to use is `Catalog`, which is assigned to a single wrapper in a file (covered at the beginning of this page); You initiate it by simply doing the following:
