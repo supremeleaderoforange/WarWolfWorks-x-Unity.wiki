@@ -1,4 +1,4 @@
-[Hooks](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/Hooks)' `Cursor` [nested class](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/nested-types) contains all utility methods based around [streaming](https://docs.microsoft.com/en-us/dotnet/api/system.io.stream?view=netframework-4.8); It also contains a full-fledged save system called Catalog Saving. (This is in a [separate page](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/Save-System-(Catalog-Saving)), including all of it's methods/properties)
+[Hooks](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/Hooks)' `Cursor` [nested class](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/nested-types) contains all utility methods based around [streaming](https://docs.microsoft.com/en-us/dotnet/api/system.io.stream?view=netframework-4.8).
 
 ## Public Methods
 ### `bool CreateFolder(string)`
