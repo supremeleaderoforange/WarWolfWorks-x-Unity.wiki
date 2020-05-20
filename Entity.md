@@ -1,3 +1,5 @@
+(The following content has been removed and is no longer available in the WarWolfWorks library)
+***
 The `Entity` class is the parent class of the entity system as well as all of it's EntityComponents.
 To use this class, include
 ```cs
