@@ -1,3 +1,5 @@
+(The following content has been removed and is no longer available in the WarWolfWorks library)
+***
 The `EntityManager` class is a core class to the entities system; As it's name suggests, it manages all entities, but it also gives you entity based utilities that allow you to manage/find them with ease.
 
 To use `EntityManager`, make sure to include
