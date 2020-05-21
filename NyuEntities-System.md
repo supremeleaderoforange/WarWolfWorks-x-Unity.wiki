@@ -81,3 +81,11 @@ And will be placed inside the parent class' components window:
 (Which can of course be expanded)
 
 ![](https://puu.sh/FMQ9L.png)
+
+### But what if you want to make a custom editor? 
+
+You can simply create a new script inside a "Editor" folder in your project, then either:
+1. Make that script implement the [`INyuComponentEditor`](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/INyuComponentEditor).
+2. Make that script implement the [`INyuSerializedEditor`](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/INyuSerializedEditor).
+
+(for more info, click on the script classes to check out their individual functionalities)
