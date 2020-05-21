@@ -89,3 +89,27 @@ You can simply create a new script inside a "Editor" folder in your project, the
 2. Make that script implement the [`INyuSerializedEditor`](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/INyuSerializedEditor).
 
 (for more info, click on the script classes to check out their individual functionalities)
+
+## Handling the Parent and it's Components
+To retrieve a NyuComponent or a INyuComponent from the parent, simply use `GetNyuComponent<T>()`, or it's shorter version, `GNC<T>()` (Also has a non-generic type search overload method).
+If you wish to retrieve the parent from any INyuComponent or NyuComponent, simply access their `NyuMain` property.
+
+As an example, let's say you want to make any entity that enters an area float upwards, then access the entity to ping it with an interface (this is only an example, please don't do that, it's here just to make the explanation above easier to understand)
+```cs
+public sealed class AirborneZone : MonoBehaviour
+{
+    private void OnTriggerEnter(Collider other)
+    {
+        if(other.TryGetComponent(out NyuMovement entityMovement)) //Retrieves the entity's movement script
+        {
+            entityMovement.AddVelocity(new Velocity(Vector3.up)); //Adds an upwards velocity so it actually goes upwards
+            if(entityMovement.NyuMain is IAirbornePingable airtity) //Checks if the movement script's parent entity implements a IAirbornePingable
+                airtity.PingAirborne(); //Pings it
+            if(entityMovement.NyuMain.TGNC(out NyuState stateHandler)) //TGNC is the shorter version of it's TryGetNyuComponent<T>(out T) method
+            {
+                stateHandler.OnStateChange?.Invoke(State.Airborne);
+            }
+        }
+    }
+}
+```
