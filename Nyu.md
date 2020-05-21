@@ -52,11 +52,11 @@ A class which handles all stats of the given entity. For more info, check out th
 
 ## Event Actions
 ### `Action OnDestroyBegin`
-Invoked right after an entity is queued for destruction using EntityManager.Destroy.
+Invoked right after this entity is queued for destruction using EntityManager.Destroy.
 ### `Action OnEnabled`
-Invoked when an entity is enabled.
+Invoked when this entity is enabled.
 ### `Action OnDisabled`
-Invoked when an entity is disabled.
+Invoked when this entity is disabled.
 
 ## Operators
 ### `implicit operator Transform(Nyu)`
