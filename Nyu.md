@@ -1,4 +1,4 @@
-The `Nyu` class is the core class of every entity in the NyuEntities system; It handles execution order with interfaces instead of reflection methods like unity does.
+The `Nyu` class is the core class of every entity in the [NyuEntities](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/NyuEntities-System) system; It handles execution order with interfaces instead of reflection methods like unity does.
 
 Supported interfaces: `INyuAwake`, `INyuStart`, `INyuUpdate`, `INyuFixedUpdate`, `INyuLateUpdate`, `INyuOnDestroyQueued`, `INyuOnDestroy`, `INyuOnEnable`, `INyuOnDisable`, `INyuOnTriggerEnter`, `INyuOnTriggerEnter2D`, `INyuOnTriggerExit`, `INyuOnTriggerExit2D`, `INyuOnCollisionEnter`, `INyuOnCollisionEnter2D`, `INyuOnCollisionExit`, `INyuOnCollisionExit2D`.
 
