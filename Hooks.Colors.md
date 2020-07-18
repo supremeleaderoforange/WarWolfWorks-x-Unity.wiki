@@ -25,3 +25,9 @@ Returns in order: Color.red, Color.yellow, Color.cyan, Color.blue, Color.magenta
 Returns all colors of the rainbow in descending order.
 ### `Color Tangelo (readonly)`
 Returns the [tangelo](https://www.colorhexa.com/f94d00) color.
+### `Color Orange (readonly)`
+Returns the [orange](https://www.colorhexa.com/ffa500) color.
+### `Color Crimson (readonly)`
+Returns the [crimson](https://www.colorhexa.com/dc143c) color.
+### `Color Pink (readonly)`
+Returns the [pink](https://www.colorhexa.com/ffc0cb) color.
