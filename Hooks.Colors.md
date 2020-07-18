@@ -31,3 +31,5 @@ Returns the [orange](https://www.colorhexa.com/ffa500) color.
 Returns the [crimson](https://www.colorhexa.com/dc143c) color.
 ### `Color Pink (readonly)`
 Returns the [pink](https://www.colorhexa.com/ffc0cb) color.
+### `Color MidnightBlue (readonly)`
+Returns the [pink](https://www.colorhexa.com/191970) color.
