@@ -1,6 +1,10 @@
 [Hooks](https://github.com/WhiteWarriorWolf/WarWolfWorks-x-Unity/wiki/Hooks)' `Rendering` [nested class](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/nested-types) contains all utility methods based on rendering and layers.
 
 ## Public Methods
+### `bool IsFullyVisible(RectTransform)`
+Returns true if the given RectTransform is fully visible in anchored position bounds.
+### `bool IsVisible(RectTransform)`
+Returns true if the given RectTransform is visible.
 ### `IsVisibleFrom(Renderer, Camera)`
 Returns true if the Renderer is visible to the Camera.
 ### `string[] LayerIdsToNames(int[])`
