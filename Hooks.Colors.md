@@ -23,3 +23,5 @@ Returns in order: Color.red, Color.yellow, Color.blue.
 Returns in order: Color.red, Color.yellow, Color.cyan, Color.blue, Color.magenta.
 ### `Color[] RainbowColors (readonly)`
 Returns all colors of the rainbow in descending order.
+### `Color Tangelo (readonly)`
+Returns the [tangelo](https://www.colorhexa.com/f94d00) color.
