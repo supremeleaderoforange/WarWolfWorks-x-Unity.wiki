@@ -1,5 +1,5 @@
 # Welcome to the WarWolfWorks-x-Unity wiki! 
-In here, we will cover all parts of the library with detailed explanations and examples. This project was made entirely by WhiteWarriorWolf, the owner of WarWolfWorks over the course of around 1.5 years.
+In here, we will cover all parts of the library with detailed explanations and examples. This project was made entirely by WaitWhatWolf, the owner of WarWolfWorks over the course of around 1.5 years.
 
 The important note to keep in mind is that most pages are designed to teach you the basics of all systems, and they will not cover every possible scenario and use of a system/class.
 
