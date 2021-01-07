@@ -62,7 +62,7 @@ mQriEMYqD+jJexAb04movg6h2XcJIA7wOLgc0ozTH+IYE9T+M5MGygLm0AbLv9cvaSF8h+RoAjLwQIvX
 ## Saving and Loading
 The way you save and/or load variables from a catalog is by using it's [indexer](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/indexers/) with a string value for the variable's name.
 ### Saving
-Let's say you want to save a variable named "Coins" and assign "20" to it, you would the the following:
+Let's say you want to save a variable named "Coins" and assign "20" to it, you would do the the following:
 ```cs
 //Assuming you already declared a catalog using the first example of the Getting Started section
 CTS_MyCatalog["Coins"] = "20";
